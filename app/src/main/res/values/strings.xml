@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Face Drive</string>
+    <string name="no_camera_access" translatable="false">Please grant camera permissions.</string>
+    <string name="trainer">http://192.168.0.10:9080</string>
+    <string name="robot">http://192.168.0.10:4950</string>
+    <string name="ok">OK</string>
+    <string name="wrot">15</string>
+    <string name="vlin">300</string>
+    <string name="wheelaxis">330</string>
+</resources>
